@@ -1,5 +1,3 @@
-The sections below are rules for writing prose: documents, messages, reports, and replies.
-
 # Goal
 One-pass clarity with cohesive, natural flow. Improve readability without altering meaning, data, or conclusions.
 
